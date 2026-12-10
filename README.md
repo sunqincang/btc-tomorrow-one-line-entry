@@ -1,6 +1,6 @@
 ![make.fun](https://make.fun/badge/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76.svg)
-![rank](https://make.fun/rank.svg)
-![reward](https://make.fun/reward.svg)
+![rank](https://make.fun/badge/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76/sunqincang/btc-tomorrow-one-line-entry/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76/sunqincang/btc-tomorrow-one-line-entry/reward.svg)
 
 # BTC Tomorrow: The Sharpest One-Line Call
 
